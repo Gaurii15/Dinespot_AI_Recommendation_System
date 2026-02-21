@@ -53,7 +53,7 @@ const Home = () => {
               className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-primary-foreground mb-6 opacity-0 animate-fade-in"
               style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
             >
-              Food Finder AI
+            DineSpot
             </h1>
 
             <p
@@ -85,7 +85,7 @@ const Home = () => {
               className="text-3xl sm:text-4xl font-extrabold text-foreground mb-4 opacity-0 animate-fade-in"
               style={{ animationDelay: "0.1s", animationFillMode: "forwards" }}
             >
-              Why Food Finder AI?
+              Why DineSpot?
             </h2>
             <p
               className="text-muted-foreground text-lg max-w-lg mx-auto opacity-0 animate-fade-in"
