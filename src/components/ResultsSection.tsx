@@ -50,8 +50,8 @@ const ResultsSection = ({ restaurants, isLoading, hasSearched }: ResultsSectionP
           <div className="w-20 h-20 rounded-full bg-muted flex items-center justify-center mb-4">
             <Frown className="w-10 h-10 text-muted-foreground" />
           </div>
-          <h3 className="text-lg font-semibold text-foreground mb-1">No results found</h3>
-          <p className="text-muted-foreground text-sm">Try adjusting your filters or searching for something else</p>
+          <h3 className="text-lg font-semibold text-foreground mb-1">Showing best available options</h3>
+          <p className="text-muted-foreground text-sm">Try adjusting your filters for more results</p>
         </div>
       )}
 
