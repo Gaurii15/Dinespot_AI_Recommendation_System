@@ -6,7 +6,7 @@ import ResultsSection from "@/components/ResultsSection";
 import Footer from "@/components/Footer";
 import type { Restaurant } from "@/components/RestaurantCard";
 
-const API_URL = "https://68f2-61-95-201-110.ngrok-free.app/recommend";
+const API_URL = "https://e073-2409-4081-2ecb-1c0b-8d5a-7da9-5eb7-e3c7.ngrok-free.app/recommend";
 
 const Index = () => {
   const [cuisine, setCuisine] = useState("");
