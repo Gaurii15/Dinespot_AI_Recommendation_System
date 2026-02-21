@@ -5,7 +5,7 @@ export interface Restaurant {
   "rate_(out_of_5)": number;
   "avg_cost_(two_people)": number;
   area: string;
-  cuisines_type: string;
+  cuisines_type: string | string[];
 }
 
 const RestaurantCard = ({ restaurant }: { restaurant: Restaurant }) => {
@@ -36,12 +36,15 @@ const RestaurantCard = ({ restaurant }: { restaurant: Restaurant }) => {
 
       {/* Cuisines */}
       <div className="flex flex-wrap gap-1.5">
-        {restaurant.cuisines_type.split(",").map((cuisine) => (
+        {(Array.isArray(restaurant.cuisines_type)
+          ? restaurant.cuisines_type
+          : restaurant.cuisines_type.split(",")
+        ).map((cuisine) => (
           <span
-            key={cuisine.trim()}
+            key={String(cuisine).trim()}
             className="px-2.5 py-1 rounded-full bg-accent text-accent-foreground text-xs font-medium"
           >
-            {cuisine.trim()}
+            {String(cuisine).trim()}
           </span>
         ))}
       </div>
