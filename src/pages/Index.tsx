@@ -4,8 +4,9 @@ import HeroSection from "@/components/HeroSection";
 import SearchSection from "@/components/SearchSection";
 import ResultsSection from "@/components/ResultsSection";
 import Footer from "@/components/Footer";
-import { searchRestaurants } from "@/data/restaurants";
 import type { Restaurant } from "@/components/RestaurantCard";
+
+const API_URL = "https://68f2-61-95-201-110.ngrok-free.app/recommend";
 
 const Index = () => {
   const [cuisine, setCuisine] = useState("");
@@ -15,14 +16,27 @@ const Index = () => {
   const [isLoading, setIsLoading] = useState(false);
   const [hasSearched, setHasSearched] = useState(false);
 
-  const handleSearch = useCallback((c: string, b: string, l: string) => {
+  const handleSearch = useCallback(async (c: string, b: string, l: string) => {
     setIsLoading(true);
     setHasSearched(true);
-    // Simulate API delay
-    setTimeout(() => {
-      setResults(searchRestaurants(c, b, l));
+    try {
+      const params = new URLSearchParams();
+      if (c) params.set("cuisine", c);
+      if (b) params.set("budget", b.charAt(0).toUpperCase() + b.slice(1));
+      if (l) params.set("area", l.toLowerCase());
+
+      const res = await fetch(`${API_URL}?${params.toString()}`, {
+        headers: { "ngrok-skip-browser-warning": "true" },
+      });
+      const data = await res.json();
+      console.log("API response:", data);
+      setResults(Array.isArray(data) ? data : []);
+    } catch (err) {
+      console.error("API error:", err);
+      setResults([]);
+    } finally {
       setIsLoading(false);
-    }, 800);
+    }
   }, []);
 
   return (

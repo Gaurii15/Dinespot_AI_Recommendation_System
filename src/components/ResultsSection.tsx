@@ -60,7 +60,7 @@ const ResultsSection = ({ restaurants, isLoading, hasSearched }: ResultsSectionP
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {restaurants.map((restaurant, i) => (
             <div
-              key={restaurant.id}
+              key={restaurant.restaurant_name + i}
               className="opacity-0 animate-fade-in-up"
               style={{ animationDelay: `${i * 0.08}s` }}
             >
