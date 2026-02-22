@@ -4,6 +4,7 @@ import HeroSection from "@/components/HeroSection";
 import SearchSection from "@/components/SearchSection";
 import ResultsSection from "@/components/ResultsSection";
 import Footer from "@/components/Footer";
+import { useFavorites } from "@/hooks/use-favorites";
 import type { Restaurant } from "@/components/RestaurantCard";
 
 const API_URL = "https://0114-61-95-201-110.ngrok-free.app/recommend";
@@ -12,11 +13,13 @@ const Index = () => {
   const [cuisine, setCuisine] = useState("");
   const [budget, setBudget] = useState("");
   const [location, setLocation] = useState("");
+  const [rating, setRating] = useState("");
   const [results, setResults] = useState<Restaurant[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [hasSearched, setHasSearched] = useState(false);
+  const { isFavorite, toggleFavorite } = useFavorites();
 
-  const handleSearch = useCallback(async (c: string, b: string, l: string) => {
+  const handleSearch = useCallback(async (c: string, b: string, l: string, r: string) => {
     setIsLoading(true);
     setHasSearched(true);
     try {
@@ -24,6 +27,7 @@ const Index = () => {
       if (c) params.set("cuisine", c);
       if (b) params.set("budget", b.charAt(0).toUpperCase() + b.slice(1));
       if (l) params.set("area", l.toLowerCase());
+      if (r) params.set("rating", r);
 
       console.log("Requesting URL:", `${API_URL}?${params.toString()}`);
       const res = await fetch(`${API_URL}?${params.toString()}`, {
@@ -41,7 +45,7 @@ const Index = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background transition-colors duration-300">
       <Navbar />
       <main className="pt-16">
         <HeroSection />
@@ -53,12 +57,16 @@ const Index = () => {
           setBudget={setBudget}
           location={location}
           setLocation={setLocation}
+          rating={rating}
+          setRating={setRating}
           isLoading={isLoading}
         />
         <ResultsSection
           restaurants={results}
           isLoading={isLoading}
           hasSearched={hasSearched}
+          isFavorite={isFavorite}
+          onToggleFavorite={toggleFavorite}
         />
       </main>
       <Footer />
