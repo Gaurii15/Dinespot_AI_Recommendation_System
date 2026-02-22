@@ -27,7 +27,7 @@ const SearchSection = ({
   };
 
   return (
-    <section id="search" className="relative -mt-12 z-20 px-4 max-w-5xl mx-auto">
+    <section id="search" className="relative z-20 px-4 max-w-5xl mx-auto mt-2">
       <form
         onSubmit={handleSubmit}
         className="glass-strong dark:glass-dark rounded-2xl shadow-glass p-6 sm:p-8"

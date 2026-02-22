@@ -52,8 +52,8 @@ const Explore = () => {
     <div className="min-h-screen bg-background transition-colors duration-300">
       <Navbar />
       <main className="pt-24 pb-8">
-        <div className="text-center mb-8 px-4">
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-foreground mb-2 opacity-0 animate-fade-in" style={{ animationFillMode: "forwards" }}>
+        <div className="text-center mb-12 px-4">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-foreground mb-3 opacity-0 animate-fade-in" style={{ animationFillMode: "forwards" }}>
             Find Your Perfect Restaurant
           </h1>
           <p className="text-muted-foreground text-lg opacity-0 animate-fade-in" style={{ animationDelay: "0.1s", animationFillMode: "forwards" }}>
