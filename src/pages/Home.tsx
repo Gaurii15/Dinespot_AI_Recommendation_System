@@ -50,10 +50,12 @@ const Home = () => {
             </div>
 
             <h1
-              className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-primary-foreground mb-6 opacity-0 animate-fade-in"
-              style={{ animationDelay: "0.2s", animationFillMode: "forwards" }}
+              className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-primary-foreground mb-6 opacity-0 animate-fade-in italic"
+              style={{ animationDelay: "0.2s", animationFillMode: "forwards", fontFamily: "'Georgia', serif" }}
             >
-            DineSpot
+              Find the Perfect
+              <br />
+              Restaurant Near You
             </h1>
 
             <p
