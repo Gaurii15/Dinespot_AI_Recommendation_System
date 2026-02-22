@@ -1,7 +1,14 @@
 const Footer = () => (
-  <footer className="border-t border-border py-8 px-4 text-center">
-    <p className="text-lg font-bold gradient-text">DineSpot 🍽️</p>
-    <p className="text-sm text-muted-foreground mt-1">Discover food you'll love, instantly.</p>
+  <footer className="border-t border-border py-10 px-4 text-center space-y-1.5">
+    <p className="text-sm text-muted-foreground">
+      <span className="font-semibold gradient-text">DineSpot 🍽️</span>
+      <span className="mx-1">:</span>
+      Discover food you'll love, instantly.
+    </p>
+    <p className="text-xs text-muted-foreground/70">
+      Design & Built by{" "}
+      <span className="font-medium text-secondary">Gauri Borse</span>
+    </p>
   </footer>
 );
 
