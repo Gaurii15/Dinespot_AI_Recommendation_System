@@ -1,114 +1,73 @@
-# DineSpot AI
+# Welcome to your Lovable project
 
-Design a modern, AI-powered restaurant recommendation web app.
+## Project info
 
-App Name: DineSpot 🍽️
+**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
 
-Tagline: "Discover food you'll love, instantly."
+## How can I edit this code?
 
-🎨 UI Style:
+There are several ways of editing your application.
 
-- Clean, minimal, and premium design
+**Use Lovable**
 
-- Soft gradient background (purple to blue or orange to pink)
+Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
 
-- Glassmorphism or card-based UI
+Changes made via Lovable will be committed automatically to this repo.
 
-- Smooth hover and transition animations
+**Use your preferred IDE**
 
-- Fully responsive (mobile + desktop)
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
-🏠 Hero Section:
+The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
-- Large heading: "Find Your Perfect Meal"
-
-- Subtext: "Personalized restaurant recommendations based on your taste, budget, and location"
-
-- Search box UI centered
-
-🔍 Search Section:
-
-Include:
-
-1. Cuisine input (text field with placeholder "e.g. South Indian, Cafe")
-
-2. Budget dropdown (Low, Medium, High)
-
-3. Location input (e.g. BTM, Koramangala)
-
-4. Search button with gradient color
-
-✨ Add:
-
-- Icons for each input field
-
-- Smooth focus effects
-
-📊 Results Section:
-
-Display results as modern cards:
-
-Each card should include:
-
-- Restaurant Name (bold)
-
-- Rating ⭐ (highlighted badge)
-
-- Cost for two 💰
-
-- Area 📍
-
-- Cuisine 🍜 (tags or chips style)
-
-🎯 Card Design:
-
-- Rounded corners
-
-- Soft shadow
-
-- Hover effect (scale + shadow increase)
-
-- Clean spacing
-
-💡 Extra Features:
-
-- Loading animation when fetching results
-
-- “No results found” message with illustration
-
-- Section title: "Top Picks For You"
-
-🎨 Colors:
-
-- Primary: Gradient (purple → blue OR orange → pink)
-
-- Secondary: white + light gray
-
-- Accent: soft neon highlights
-
-🔚 Footer:
-
-- Minimal footer with app name and tagline
-
-Make it visually stunning, modern, and startup-level quality.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/1b590728-fb7c-4839-b18a-445e8ede54ef).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Follow these steps:
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
+# Step 1: Clone the repository using the project's Git URL.
+git clone <YOUR_GIT_URL>
+
+# Step 2: Navigate to the project directory.
+cd <YOUR_PROJECT_NAME>
+
+# Step 3: Install the necessary dependencies.
 npm i
+
+# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
+
+**Edit a file directly in GitHub**
+
+- Navigate to the desired file(s).
+- Click the "Edit" button (pencil icon) at the top right of the file view.
+- Make your changes and commit the changes.
+
+**Use GitHub Codespaces**
+
+- Navigate to the main page of your repository.
+- Click on the "Code" button (green button) near the top right.
+- Select the "Codespaces" tab.
+- Click on "New codespace" to launch a new Codespace environment.
+- Edit files directly within the Codespace and commit and push your changes once you're done.
+
+## What technologies are used for this project?
+
+This project is built with:
+
+- Vite
+- TypeScript
+- React
+- shadcn-ui
+- Tailwind CSS
+
+## How can I deploy this project?
+
+Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+
+## Can I connect a custom domain to my Lovable project?
+
+Yes, you can!
+
+To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+
+Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
