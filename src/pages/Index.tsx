@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import { useFavorites } from "@/hooks/use-favorites";
 import type { Restaurant } from "@/components/RestaurantCard";
 
-const API_URL = "https://0114-61-95-201-110.ngrok-free.app/recommend";
+const API_URL = "https://dinespot-backend-f80s.onrender.com/recommend";
 
 const Index = () => {
   const [cuisine, setCuisine] = useState("");
@@ -29,10 +29,11 @@ const Index = () => {
       if (l) params.set("area", l.toLowerCase());
       if (r) params.set("rating", r);
 
-      console.log("Requesting URL:", `${API_URL}?${params.toString()}`);
-      const res = await fetch(`${API_URL}?${params.toString()}`, {
-        headers: { "ngrok-skip-browser-warning": "true" },
-      });
+      const url = `${API_URL}?${params.toString()}`;
+      console.log("Requesting URL:", url);
+
+      const res = await fetch(url);
+
       const data = await res.json();
       console.log("API response:", data);
       setResults(Array.isArray(data) ? data : []);
