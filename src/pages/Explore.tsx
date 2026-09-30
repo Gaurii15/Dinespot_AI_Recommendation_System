@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import { useFavorites } from "@/hooks/use-favorites";
 import type { Restaurant } from "@/components/RestaurantCard";
 
-const API_URL = "https://9cf3-61-95-201-110.ngrok-free.app/recommend";
+const API_URL = "https://56f2-61-95-201-110.ngrok-free.app/recommend";
 
 const Explore = () => {
   const [cuisine, setCuisine] = useState("");
